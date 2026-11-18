@@ -1,3 +1,10 @@
+# 0.0.11 (2026-11-18)
+
+* [Technical] Upgrade minor and patch dependencies (`react-router` 8.5.2, `wrangler` 4.165.0, `@cloudflare/vite-plugin` 1.70.0, `vite` 8.3.8, `vitest` 5.1.1, `typescript-eslint` 8.73.0, `lucide-react` 1.75.0, `opening_hours` 3.16.0, …).
+* [Technical] Remove `eslint-plugin-react-compiler`: its rules are provided by `eslint-plugin-react-hooks` 7.
+* [Technical] Update vulnerable transitive dependencies (`zod`, `glob`) through npm overrides.
+* [Technical] Require Node.js 26.13.0 or later (`engines`), aligned with `.nvmrc`.
+
 # 0.0.10 (2026-03-25)
 
 * [Technical] Upgrade `lucide-react` from 0.574.0 to 1.0.1.

@@ -6,7 +6,6 @@ import importPlugin from "eslint-plugin-import";
 import jsxA11y from "eslint-plugin-jsx-a11y";
 import promise from "eslint-plugin-promise";
 import react from "eslint-plugin-react";
-import reactCompiler from "eslint-plugin-react-compiler";
 import reactHooks from "eslint-plugin-react-hooks";
 import reactRefresh from "eslint-plugin-react-refresh";
 import { defineConfig } from "eslint/config";
@@ -54,7 +53,6 @@ export default defineConfig(
       "react": react,
       "jsx-a11y": jsxA11y,
       "import": importPlugin,
-      "react-compiler": reactCompiler,
       "better-tailwindcss": eslintPluginBetterTailwindcss,
     },
     settings: {
@@ -74,7 +72,6 @@ export default defineConfig(
       ...importPlugin.configs.recommended.rules,
       ...importPlugin.configs.typescript.rules,
       ...eslintPluginBetterTailwindcss.configs["recommended-warn"].rules,
-      "react-compiler/react-compiler": "error",
       "react/react-in-jsx-scope": "off",
       "@typescript-eslint/no-explicit-any": "error",
       "react/no-unescaped-entities": "off",
